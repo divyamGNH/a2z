@@ -1,0 +1,625 @@
+READ-ONLY COLLECTION — 2026-12-04
+284 completed sheet entries. All 495 sheet entries inspected.
+Completion and bookmark controls were not changed.
+Basic Hashing appears in two sections; both sheet appearances are retained.
+Source: https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet
+
+
+Beginner Problems
+=================
+- Easy and Medium [Logic Building (Patterns)]
+- Theory with examples [Time Complexity]
+- STL [Standard Libraries & Collections]
+- Java Collections [Standard Libraries & Collections]
+- Count all Digits of a Number [Basic Maths]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/count-digits-in-a-number
+- Reverse a number [Basic Maths]
+  https://leetcode.com/problems/reverse-integer/
+- Palindrome Number [Basic Maths]
+  https://leetcode.com/problems/palindrome-number/
+- Factorial of a given number [Basic Maths]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/factorial-of-a-number
+- Check if the Number is Armstrong [Basic Maths]
+  https://leetcode.com/problems/armstrong-number/
+- Largest Odd Number in a String [Basic Strings]
+  https://leetcode.com/problems/largest-odd-number-in-string/
+- Isomorphic Strings [Basic Strings]
+  https://leetcode.com/problems/isomorphic-strings/
+- Rotate String [Basic Strings]
+  https://leetcode.com/problems/rotate-string/
+- Sort Characters by Frequency [Basic Strings]
+  https://leetcode.com/problems/sort-characters-by-frequency/
+- Sum of First N Numbers [Basic Recursion]
+  https://takeuforward.org/practice/dsa/sum-of-first-n-numbers
+- Check if String is Palindrome or Not  [Basic Recursion]
+  https://leetcode.com/problems/valid-palindrome/
+- Check if the Array is Sorted II [Basic Recursion]
+  https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/#:~:text=Input%3A%20nums%20%3D%20%5B2%2C,no%20rotation)%20to%20make%20nums.
+- Fibonacci Number [Basic Recursion]
+  https://leetcode.com/problems/fibonacci-number/
+- Basic Hashing [Concept Basics]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/hashing-data-structures
+
+Sorting
+=======
+- Selection Sort [Algorithms]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/selection-sort-algorithm
+- Bubble Sort [Algorithms]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/bubble-sort-algorithm
+- Insertion Sorting [Algorithms]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/insertion-sort-algorithm
+- Merge Sorting [Algorithms]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/merge-sort-algorithm
+
+Arrays
+======
+- Linear Search [Fundamentals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/linear-search-algorithm
+- Largest Element  [Fundamentals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/find-the-largest-element-in-an-array
+- Second Largest Element [Fundamentals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/second-largest-element
+- Maximum Consecutive Ones [Fundamentals]
+  https://leetcode.com/problems/max-consecutive-ones/
+- Left Rotate Array by One [Fundamentals]
+  https://leetcode.com/problems/rotate-array/
+- Left Rotate Array by K Places [Fundamentals]
+  https://leetcode.com/problems/rotate-array/
+- Move Zeros to End [Logic Building]
+  https://leetcode.com/problems/move-zeroes/
+- Find missing number [Logic Building]
+  https://leetcode.com/problems/missing-number/
+- Union of two sorted arrays [Logic Building]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/union-of-two-sorted-arrays
+- Majority Element-I [FAQs(Medium)]
+  https://leetcode.com/problems/majority-element/
+- Leaders in an Array [FAQs(Medium)]
+  https://leetcode.com/problems/buildings-with-an-ocean-view/
+- Rearrange array elements by sign [FAQs(Medium)]
+  https://leetcode.com/problems/rearrange-array-elements-by-sign/
+- Print the matrix in spiral manner [FAQs(Medium)]
+  https://leetcode.com/problems/spiral-matrix/
+- Pascal's Triangle I [FAQs(Medium)]
+  https://leetcode.com/problems/pascals-triangle/
+- Rotate matrix by 90 degrees [FAQs(Medium)]
+  https://leetcode.com/problems/rotate-image/
+- Set Matrix Zeroes [FAQs(Medium)]
+  https://leetcode.com/problems/set-matrix-zeroes/
+- Two Sum [FAQs(Medium)]
+  https://leetcode.com/problems/two-sum/
+- 3 Sum [FAQs(Medium)]
+  https://leetcode.com/problems/3sum/
+- 4 Sum [FAQs(Medium)]
+  https://leetcode.com/problems/4sum/
+- Next Permutation [FAQs(Medium)]
+  https://leetcode.com/problems/next-permutation/
+- Find the repeating and missing number [FAQs(Hard)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/find-the-missing-and-repeating-numbers-in-an-array
+- Count Inversions [FAQs(Hard)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/count-inversions-in-an-array-using-merge-sort
+- Reverse Pairs [FAQs(Hard)]
+  https://leetcode.com/problems/reverse-pairs/
+- Maximum Product Subarray in an Array [FAQs(Hard)]
+  https://leetcode.com/problems/maximum-product-subarray/
+- Merge two sorted arrays without extra space [FAQs(Hard)]
+  https://leetcode.com/problems/merge-sorted-array/
+
+Hashing
+=======
+- Basic Hashing [Theory]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/hashing-data-structures
+- Longest subarray with sum K [FAQs]
+  https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/
+- Largest Subarray with Sum 0 [FAQs]
+  https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/
+- Count subarrays with given sum [FAQs]
+  https://leetcode.com/problems/subarray-sum-equals-k/
+- Count subarrays with given xor K [FAQs]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/count-subarrays-with-a-given-xor-k
+
+Binary Search
+=============
+- Search X in sorted array [Fundamentals]
+  https://leetcode.com/problems/binary-search/
+- Lower Bound  [Fundamentals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/lower-bound-in-sorted-array
+- Upper Bound [Fundamentals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/upper-bound-in-sorted-array
+- Search insert position [Logic Building]
+  https://leetcode.com/problems/search-insert-position/
+- Floor and Ceil in Sorted Array [Logic Building]
+  https://takeuforward.org/practice/dsa/floor-and-ceil-in-sorted-array
+- First and last occurrence [Logic Building]
+  https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+- Search in rotated sorted array-I [Logic Building]
+  https://leetcode.com/problems/search-in-rotated-sorted-array/
+- Search in rotated sorted array-II [Logic Building]
+  https://leetcode.com/problems/search-in-rotated-sorted-array-ii/
+- Find minimum in Rotated Sorted Array [Logic Building]
+  https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+- Find out how many times the array is rotated [Logic Building]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/rotation-count-sorted-array
+- Single element in sorted array [Logic Building]
+  https://leetcode.com/problems/single-element-in-a-sorted-array/
+- Count Occurrences in a Sorted Array [Logic Building]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/count-occurrences-in-a-sorted-array
+- Find square root of a number [On answers]
+  https://leetcode.com/problems/sqrtx/
+- Find Nth root of a number [On answers]
+  https://takeuforward.org/practice/dsa/find-nth-root-of-a-number
+- Find the smallest divisor [On answers]
+  https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/
+- Koko eating bananas [On answers]
+  https://leetcode.com/problems/koko-eating-bananas/
+- Minimum days to make M bouquets [On answers]
+  https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/
+- Capacity to Ship Packages Within D Days [On answers]
+  https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
+- Kth Missing Positive Number [On answers]
+  https://leetcode.com/problems/kth-missing-positive-number/
+- Painter's Partition [On answers]
+  https://leetcode.com/problems/split-array-largest-sum/
+- Aggressive Cows [FAQs]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/aggressive-cows
+- Book Allocation Problem [FAQs]
+  https://leetcode.com/problems/split-array-largest-sum/
+- Find peak element [FAQs]
+  https://leetcode.com/problems/find-peak-element/
+- Median of 2 sorted arrays [FAQs]
+  https://leetcode.com/problems/median-of-two-sorted-arrays/
+- Kth element of 2 sorted arrays [FAQs]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/kth-element-of-two-sorted-arrays
+- Minimize Max Distance to Gas Station [FAQs]
+  https://leetcode.com/problems/minimize-max-distance-to-gas-station/
+- Split array - largest sum [FAQs]
+  https://leetcode.com/problems/split-array-largest-sum/
+- Find row with maximum 1's [2D Arrays]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/find-the-row-with-maximum-1s-in-a-sorted-binary-matrix
+- Search in a 2D Matrix [2D Arrays]
+  https://leetcode.com/problems/search-a-2d-matrix/
+- Search in 2D matrix - II [2D Arrays]
+  https://leetcode.com/problems/search-a-2d-matrix-ii/
+
+Strings (Basic and Medium)
+==========================
+- Remove Outermost Parentheses [Parentheses]
+  https://leetcode.com/problems/remove-outermost-parentheses/
+- Sum of Beauty of All Substrings [Substring Problems]
+  https://leetcode.com/problems/sum-of-beauty-of-all-substrings/
+
+Recursion
+=========
+- Generate Parentheses [Implementation Problems]
+  https://leetcode.com/problems/generate-parentheses/
+- Power Set [Implementation Problems]
+  https://leetcode.com/problems/subsets/
+- Count Good Numbers [Implementation Problems]
+  https://leetcode.com/problems/count-good-numbers/
+- Learn All Patterns of Subsequences (Theory) [Subsequence Pattern Problems]
+- Check if there exists a subsequence with sum K [Subsequence Pattern Problems]
+  https://takeuforward.org/practice/dsa/check-if-there-exists-a-subsequence-with-sum-k
+- Count all subsequences with sum K [Subsequence Pattern Problems]
+  https://takeuforward.org/practice/dsa/count-all-subsequences-with-sum-k
+- Generate Binary Strings Without Consecutive 1s [Subsequence Pattern Problems]
+  https://takeuforward.org/practice/dsa/generate-binary-strings-without-consecutive-1s
+- Combination Sum [FAQs (Medium)]
+  https://leetcode.com/problems/combination-sum/
+- Combination Sum II [FAQs (Medium)]
+  https://leetcode.com/problems/combination-sum-ii/
+- Subsets I [FAQs (Medium)]
+  https://leetcode.com/problems/subsets/
+- Subsets II [FAQs (Medium)]
+  https://leetcode.com/problems/subsets-ii/
+- Combination Sum III [FAQs (Medium)]
+  https://leetcode.com/problems/combination-sum-iii/
+
+Linked-List
+===========
+- Introduction to Singly LinkedList [Fundamentals (Single LL)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/singly-linked-list
+- Deletion of the head of LL [Fundamentals (Single LL)]
+  https://leetcode.com/problems/delete-node-in-a-linked-list/
+- Insertion at the head of Linked List [Fundamentals (Single LL)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/insert-a-node-at-the-beginning-of-a-singly-linked-list
+- Find the length of the Linked List [Fundamentals (Single LL)]
+  https://takeuforward.org/practice/dsa/find-the-length-of-the-linked-list
+- Search in Linked List [Fundamentals (Single LL)]
+  https://takeuforward.org/practice/dsa/search-in-linked-list
+- Introduction to Doubly LL [Fundamentals (Doubly LL)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/doubly-linked-list
+- Insert node before head in Doubly Linked List [Fundamentals (Doubly LL)]
+  https://takeuforward.org/practice/dsa/insert-node-before-head-in-dll
+- Delete head of Doubly Linked List [Fundamentals (Doubly LL)]
+  https://takeuforward.org/practice/dsa/delete-head-of-dll
+- Reverse a Doubly Linked List [Fundamentals (Doubly LL)]
+  https://leetcode.com/problems/reverse-linked-list/
+- Add two numbers in Linked List [Logic Building]
+  https://leetcode.com/problems/add-two-numbers/
+- Segregate odd and even nodes in Linked List [Logic Building]
+  https://leetcode.com/problems/odd-even-linked-list/
+- Add one to a number represented by LL [FAQs (Medium)]
+  https://leetcode.com/problems/plus-one-linked-list/
+- Delete the middle node in LL [FAQs (Medium)]
+  https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/
+- Length of loop in LL [FAQs (Medium)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/length-of-cycle-linked-list
+- Clone a LL with random and next pointer [FAQs (Hard)]
+  https://leetcode.com/problems/copy-list-with-random-pointer/
+- Delete all occurrences of a key in DLL [FAQS (DLL)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/delete-all-occurrences-of-a-key-in-a-doubly-linked-list
+- Remove duplicates from sorted DLL [FAQS (DLL)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/remove-duplicates-from-a-sorted-doubly-linked-list
+- Find Pairs with Given Sum in Doubly Linked List [FAQS (DLL)]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/find-pairs-with-given-sum-in-doubly-linked-list
+
+Bit Manipulation
+================
+- Introduction to Bits and Tricks [Theory]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/programming-fundamentals/bit-basics-and-operators
+- Check if the i-th bit is Set or Not [Bit Fundamentals]
+  https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not
+- Check if a Number is Odd or Not [Bit Fundamentals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/check-even-or-odd
+- Check if a Number is Power of 2 or Not [Bit Fundamentals]
+  https://leetcode.com/problems/power-of-two/
+- Count the Number of Set Bits [Bit Fundamentals]
+  https://leetcode.com/problems/number-of-1-bits/
+- Swap Two Numbers [Bit Fundamentals]
+  https://takeuforward.org/practice/dsa/swap-two-numbers
+- Minimum Bit Flips to Convert Number [Problems]
+  https://leetcode.com/problems/minimum-bit-flips-to-convert-number/
+- Single Number - I [Problems]
+  https://leetcode.com/problems/single-number/
+- Divide two numbers without multiplication and division [Problems]
+  https://leetcode.com/problems/divide-two-integers/
+- Power Set Bit Manipulation [Problems]
+  https://leetcode.com/problems/subsets/
+
+Greedy Algorithms
+=================
+- Assign Cookies [Easy]
+  https://leetcode.com/problems/assign-cookies/
+- Lemonade Change [Easy]
+  https://leetcode.com/problems/lemonade-change/
+- Fractional Knapsack [Easy]
+  https://takeuforward.org/practice/dsa/fractional-knapsack
+- Jump Game - I [Easy]
+  https://leetcode.com/problems/jump-game/
+- Shortest Job First [Scheduling and Interval Problems]
+  https://takeuforward.org/practice/dsa/shortest-job-first
+- Job sequencing Problem [Scheduling and Interval Problems]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/job-sequencing-problem
+- N meetings in one room [Scheduling and Interval Problems]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/n-meetings-in-one-room
+- Non-overlapping Intervals [Scheduling and Interval Problems]
+  https://leetcode.com/problems/non-overlapping-intervals/
+- Insert Interval [Scheduling and Interval Problems]
+  https://leetcode.com/problems/insert-interval/
+- Merge Intervals [Scheduling and Interval Problems]
+  https://leetcode.com/problems/merge-intervals/
+- Minimum number of platforms required for a railway [Scheduling and Interval Problems]
+  https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/
+- Valid Parenthesis Checker [Hard]
+  https://leetcode.com/problems/valid-parenthesis-string/
+- Candy [Hard]
+  https://leetcode.com/problems/candy/
+- Jump Game II [Hard]
+  https://leetcode.com/problems/jump-game-ii/
+
+Sliding Window / 2 Pointer
+==========================
+- Maximum Points You Can Obtain from Cards  [Constant Window]
+  https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/
+-  Max Consecutive Ones III [Longest and Smallest Window Problems]
+  https://leetcode.com/problems/max-consecutive-ones-iii/
+-  Fruit Into Baskets [Longest and Smallest Window Problems]
+  https://leetcode.com/problems/fruit-into-baskets/
+- Longest Substring With At Most K Distinct Characters [Longest and Smallest Window Problems]
+  https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/
+- Longest Repeating Character Replacement [Longest and Smallest Window Problems]
+  https://leetcode.com/problems/longest-repeating-character-replacement/
+- Minimum Window Substring  [Longest and Smallest Window Problems]
+  https://leetcode.com/problems/minimum-window-substring/
+- Minimum Window Subsequence [Longest and Smallest Window Problems]
+  https://leetcode.com/problems/minimum-window-subsequence/
+- Number of Substrings Containing All Three Characters [Counting Subarrays / Substrings Problems]
+  https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/
+- Binary Subarrays With Sum [Counting Subarrays / Substrings Problems]
+  https://leetcode.com/problems/binary-subarrays-with-sum/
+- Count number of Nice subarrays [Counting Subarrays / Substrings Problems]
+  https://leetcode.com/problems/count-number-of-nice-subarrays/
+- Subarrays with K Different Integers [Counting Subarrays / Substrings Problems]
+  https://leetcode.com/problems/subarrays-with-k-different-integers/
+
+Stack / Queues
+==============
+- Implement Stack using Arrays [Implementation]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/implement-a-stack-using-an-array
+- Implement Queue using Arrays [Implementation]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/implement-a-queue-using-an-array
+- Implement stack using Linkedlist [Implementation]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/implement-a-stack-using-a-linked-list
+- Balanced Paranthesis [Implementation]
+  https://leetcode.com/problems/valid-parentheses/
+- Infix to Postfix Conversion [Prefix, Infix and Postfix Conversions]
+  https://takeuforward.org/practice/dsa/infix-to-postfix-conversion
+- Infix to Prefix Conversion [Prefix, Infix and Postfix Conversions]
+  https://takeuforward.org/practice/dsa/infix-to-prefix-conversion
+- Prefix to Infix Conversion [Prefix, Infix and Postfix Conversions]
+  https://takeuforward.org/practice/dsa/prefix-to-infix-conversion
+- Prefix to Postfix Conversion [Prefix, Infix and Postfix Conversions]
+  https://takeuforward.org/practice/dsa/prefix-to-postfix-conversion
+- Postfix to Infix Conversion [Prefix, Infix and Postfix Conversions]
+  https://takeuforward.org/practice/dsa/postfix-to-infix-conversion
+- Postfix to Prefix Conversion [Prefix, Infix and Postfix Conversions]
+  https://takeuforward.org/practice/dsa/postfix-to-prefix-conversion
+- Next Greater Element [Monotonic Stack]
+  https://leetcode.com/problems/next-greater-element-i/
+- Next Greater Element - 2 [Monotonic Stack]
+  https://leetcode.com/problems/next-greater-element-ii/
+- Asteroid Collision [Monotonic Stack]
+  https://leetcode.com/problems/asteroid-collision/
+- Next Smaller Element [Monotonic Stack]
+  https://takeuforward.org/practice/dsa/next-smaller-element
+- Implement Min Stack [FAQs]
+  https://leetcode.com/problems/min-stack/
+- Trapping Rainwater [FAQs]
+  https://leetcode.com/problems/trapping-rain-water/
+- Number of Greater Elements to the Right [FAQs]
+  https://takeuforward.org/practice/dsa/number-of-greater-elements-to-the-right
+
+Binary Trees
+============
+- Introduction  [Theory/Traversals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/trees/binary-tree-data-structure
+- Preorder Traversal [Theory/Traversals]
+  https://leetcode.com/problems/binary-tree-preorder-traversal/
+- Postorder Traversal [Theory/Traversals]
+  https://leetcode.com/problems/binary-tree-postorder-traversal/
+- Level Order Traversal [Theory/Traversals]
+  https://leetcode.com/problems/binary-tree-level-order-traversal/
+- Pre, Post, Inorder in one traversal [Theory/Traversals]
+  https://takeuforward.org/practice/dsa/pre%2C-post%2C-inorder-in-one-traversal
+- Maximum Depth in BT [Medium Problems]
+  https://leetcode.com/problems/maximum-depth-of-binary-tree/
+- Check if two trees are identical or not [Medium Problems]
+  https://leetcode.com/problems/same-tree/
+- Check for balanced binary tree [Medium Problems]
+  https://leetcode.com/problems/balanced-binary-tree/
+- Diameter of Binary Tree [Medium Problems]
+  https://leetcode.com/problems/diameter-of-binary-tree/
+- Maximum path sum  [Medium Problems]
+  https://leetcode.com/problems/binary-tree-maximum-path-sum/
+- Children Sum Property in Binary Tree [Medium Problems]
+  https://takeuforward.org/practice/dsa/children-sum-property-in-binary-tree
+- Zig Zag or Spiral Traversal [FAQs]
+  https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+- Vertical Order Traversal [FAQs]
+  https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/
+- Top View of BT [FAQs]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/trees/top-view-of-binary-tree
+- Bottom view of BT [FAQs]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/trees/bottom-view-of-binary-tree
+- Print root to leaf path in BT [FAQs]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/trees/print-root-to-leaf-path-in-binary-tree
+- Lowest Common Ancestor in BT [FAQs]
+  https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+- Maximum Width of BT [FAQs]
+  https://leetcode.com/problems/maximum-width-of-binary-tree/
+- Print all nodes at a distance of K in BT [FAQs]
+  https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/
+- Minimum time taken to burn the BT from a given Node [FAQs]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/trees/minimum-time-burn-binary-tree
+- Count total nodes in a complete BT [FAQs]
+  https://leetcode.com/problems/count-complete-tree-nodes/
+- Flatten Binary Tree to Linked List [FAQs]
+  https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
+- Requirements needed to construct a unique BT [Construction Problems]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/trees/requirements-needed-to-construct-a-unique-binary-tree
+- Construct a BT from Preorder and Inorder [Construction Problems]
+  https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+- Serialize and De-serialize BT [Construction Problems]
+  https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+
+Binary Search Trees
+===================
+- Introduction to BST [Theory and Basics]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/binary-search-tree
+- Search in BST [Theory and Basics]
+  https://leetcode.com/problems/search-in-a-binary-search-tree/
+- Floor and Ceil in a BST [Theory and Basics]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/floor-and-ceil-in-a-bst
+- Minimum and Maximum in BST [Theory and Basics]
+  https://takeuforward.org/practice/dsa/minimum-and-maximum-in-bst
+- Insert a given node in BST [Medium]
+  https://leetcode.com/problems/insert-into-a-binary-search-tree/
+- Delete a node in BST [Medium]
+  https://leetcode.com/problems/delete-node-in-a-bst/
+- Kth Smallest and Largest element in BST [Medium]
+  https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+- Check if a tree is a BST or not [Medium]
+  https://leetcode.com/problems/validate-binary-search-tree/
+- LCA in BST [Medium]
+  https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
+- Construct a BST from a preorder traversal [Medium]
+  https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/
+- Inorder successor and predecessor in BST [Medium]
+  https://leetcode.com/problems/inorder-successor-in-bst/
+- Two sum in BST [FAQs]
+  https://leetcode.com/problems/two-sum-iv-input-is-a-bst/
+- Correct BST with two nodes swapped [FAQs]
+  https://leetcode.com/problems/recover-binary-search-tree/
+- Largest BST in Binary Tree [FAQs]
+  https://leetcode.com/problems/largest-bst-subtree/
+
+Heaps
+=====
+- Implement Min Heap [Theory and Implementation]
+  https://takeuforward.org/practice/dsa/implement-min-heap
+
+Graphs
+======
+- Introduction to Graph [Theory and traversals]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/introduction-to-graph
+- Traversal Techniques [Theory and traversals]
+  https://takeuforward.org/practice/dsa/traversal-techniques
+- Connected Components [Theory and traversals]
+  https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/
+- Number of provinces [Traversal Problems]
+  https://leetcode.com/problems/number-of-provinces/
+- Number of islands [Traversal Problems]
+  https://leetcode.com/problems/number-of-islands/
+- Flood fill algorithm [Traversal Problems]
+  https://leetcode.com/problems/flood-fill/
+- Number of enclaves [Traversal Problems]
+  https://leetcode.com/problems/number-of-enclaves/
+- Rotten Oranges [Traversal Problems]
+  https://leetcode.com/problems/rotting-oranges/
+- Distance of nearest cell having one [Traversal Problems]
+  https://leetcode.com/problems/01-matrix/
+- Surrounded Regions [Traversal Problems]
+  https://leetcode.com/problems/surrounded-regions/
+- Detect a cycle in an undirected graph [Cycles]
+  https://leetcode.com/problems/course-schedule/
+- Topological sort or Kahn's algorithm [Cycles]
+  https://takeuforward.org/practice/dsa/topological-sort-or-kahns-algorithm
+- Detect a cycle in a directed graph [Cycles]
+  https://leetcode.com/problems/course-schedule/
+- Find eventual safe states [Hard Problems]
+  https://leetcode.com/problems/find-eventual-safe-states/
+- Course Schedule I [Hard Problems]
+  https://leetcode.com/problems/course-schedule/
+- Course Schedule II [Hard Problems]
+  https://leetcode.com/problems/course-schedule-ii/
+- Alien Dictionary [Hard Problems]
+  https://leetcode.com/problems/alien-dictionary/
+- Shortest path in DAG [Hard Problems]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/shortest-path-in-a-directed-acyclic-graph-dag
+- Shortest path in undirected graph with unit weights [Hard Problems]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/shortest-path-in-an-unweighted-undirected-graph-using-bfs
+- Word ladder I [Hard Problems]
+  https://leetcode.com/problems/word-ladder/
+- Word ladder II [Hard Problems]
+  https://leetcode.com/problems/word-ladder-ii/
+- Shortest Distance in a Binary Maze [Shortest Path Algorithms]
+  https://leetcode.com/problems/shortest-path-in-binary-matrix/
+- Path with minimum effort [Shortest Path Algorithms]
+  https://leetcode.com/problems/path-with-minimum-effort/
+- Cheapest flight within K stops [Shortest Path Algorithms]
+  https://leetcode.com/problems/cheapest-flights-within-k-stops/
+- Minimum multiplications to reach end [Shortest Path Algorithms]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/minimum-multiplications-to-reach-end
+- Number of ways to arrive at destination [Shortest Path Algorithms]
+  https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/
+- Floyd warshall algorithm [Shortest Path Algorithms]
+  https://takeuforward.org/practice/dsa/floyd-warshall-algorithm
+- Find the city with the smallest number of neighbors [Shortest Path Algorithms]
+  https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/
+- Network Delay Time [Shortest Path Algorithms]
+  https://leetcode.com/problems/network-delay-time/
+- MST theory [Minimum Spanning Tree]
+- Disjoint Set  [Minimum Spanning Tree]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/disjoint-set-union
+- Find the MST weight [Minimum Spanning Tree]
+  https://leetcode.com/problems/connecting-cities-with-minimum-cost/
+- Number of operations to make network connected [Hard Problems II]
+  https://leetcode.com/problems/number-of-operations-to-make-network-connected/
+- Accounts merge [Hard Problems II]
+  https://leetcode.com/problems/accounts-merge/
+- Number of islands II [Hard Problems II]
+  https://leetcode.com/problems/number-of-islands-ii/
+- Making a large island [Hard Problems II]
+  https://leetcode.com/problems/making-a-large-island/
+- Most stones removed with same row or column [Hard Problems II]
+  https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/
+- Kosaraju's algorithm [Additional Algorithms]
+  https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/discuss/766485/kosaraju-algorithm-on
+- Bridges in graph [Additional Algorithms]
+  https://leetcode.com/problems/critical-connections-in-a-network/
+- Articulation point in graph [Additional Algorithms]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/articulation-points-in-graph
+
+Dynamic Programming
+===================
+- Introduction to DP [Introduction]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/dynamic-programming-memoization-tabulation
+- Climbing stairs [1D DP]
+  https://leetcode.com/problems/climbing-stairs/
+- Frog Jump [1D DP]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/frog-jump-minimum-energy
+- Frog jump with K distances [1D DP]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/frog-jump-with-k-distances
+- Maximum sum of non adjacent elements [1D DP]
+  https://leetcode.com/problems/house-robber/
+- House robber [1D DP]
+  https://leetcode.com/problems/house-robber-ii/
+- Ninja's training [2D DP]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/ninjas-training
+- Unique paths II [DP on grids]
+  https://leetcode.com/problems/unique-paths-ii/
+- Minimum Falling Path Sum [DP on grids]
+  https://leetcode.com/problems/minimum-falling-path-sum/
+- Triangle [DP on grids]
+  https://leetcode.com/problems/triangle/
+- Best time to buy and sell stock [DP on stocks]
+  https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+- Best time to buy and sell stock II [DP on stocks]
+  https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+- Best time to buy and sell stock III [DP on stocks]
+  https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
+- Best time to buy and sell stock IV [DP on stocks]
+  https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/
+- Best time to buy and sell stock with transaction fees [DP on stocks]
+  https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/
+- Best Time to Buy and Sell Stock with Cooldown [DP on stocks]
+  https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/
+- Partition equal subset sum [DP on subsequences]
+  https://leetcode.com/problems/partition-equal-subset-sum/
+- Count subsets with sum K [DP on subsequences]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/count-subsets-with-sum-k
+- Count partitions with given difference [DP on subsequences]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/count-partitions-with-a-given-difference
+- Minimum coins [DP on subsequences]
+  https://leetcode.com/problems/coin-change/
+- Target sum [DP on subsequences]
+  https://leetcode.com/problems/target-sum/
+- Unbounded knapsack [DP on subsequences]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/unbounded-knapsack
+- Longest Increasing Subsequence [LIS]
+  https://leetcode.com/problems/longest-increasing-subsequence/
+- Print Longest Increasing Subsequence [LIS]
+  https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/print-longest-increasing-subsequence
+- Longest common subsequence [DP on strings]
+  https://leetcode.com/problems/longest-common-subsequence/
+- Longest common substring [DP on strings]
+  https://takeuforward.org/practice/dsa/longest-common-substring
+- Longest palindromic subsequence [DP on strings]
+  https://leetcode.com/problems/longest-palindromic-subsequence/
+- Minimum insertions or deletions to convert string A to B [DP on strings]
+  https://leetcode.com/problems/delete-operation-for-two-strings/
+- Shortest common supersequence [DP on strings]
+  https://leetcode.com/problems/shortest-common-supersequence/
+- Distinct subsequences [DP on strings]
+  https://leetcode.com/problems/distinct-subsequences/
+- Edit distance [DP on strings]
+  https://leetcode.com/problems/edit-distance/
+- Wildcard matching [DP on strings]
+  https://leetcode.com/problems/wildcard-matching/
+- Matrix chain multiplication [MCM DP]
+  https://takeuforward.org/practice/dsa/matrix-chain-multiplication
+- Palindrome partitioning II  [MCM DP]
+  https://leetcode.com/problems/palindrome-partitioning-ii/
+- Partition Array for Maximum Sum [MCM DP]
+  https://leetcode.com/problems/partition-array-for-maximum-sum/
+- Minimum cost to cut the stick [MCM DP]
+  https://leetcode.com/problems/minimum-cost-to-cut-a-stick/
+
+Strings (Advanced Algo)
+=======================
+- Reverse every word in a string [Medium Problems]
+  https://leetcode.com/problems/reverse-words-in-a-string/
+
+Maths
+=====
+- Count primes in range L to R [Sieve of Eratosthenes]
+  https://leetcode.com/problems/count-primes/
