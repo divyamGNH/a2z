@@ -77,6 +77,19 @@ Put backend environment values in the host's secret/environment dashboard rather
 
 Use same-site frontend/API domains such as `sheet.example.com` and `api.example.com` with the current cookie configuration. For unrelated default hosting domains, configure a same-origin API proxy first. The API currently assumes one trusted reverse proxy in production.
 
+### Current Vercel + Render deployment
+
+`frontend/vercel.json` forwards `/api/*` from the frontend domain to the Render Node service. Authentication and progress remain implemented in Node; Vercel only forwards requests. Do not enable caching for these routes or disable OAuth state-cookie verification.
+
+Configure these settings together, then redeploy both services:
+
+- Vercel `NEXT_PUBLIC_API_URL=https://a2z-sepia.vercel.app` (no `/api` suffix).
+- Render `FRONTEND_URL=https://a2z-sepia.vercel.app`.
+- Render `BETTER_AUTH_URL=https://a2z-sepia.vercel.app` (the public authentication origin through the proxy).
+- GitHub production redirect URI: `https://a2z-sepia.vercel.app/api/auth/callback/github`.
+
+The Render service address remains `https://a2z-77cw.onrender.com`, as used in the proxy destination. Keep the stable backend auth secret and GitHub credentials. Begin a fresh login after redeployment; earlier OAuth attempts cannot be resumed. Verify the proxied `/api/config` and complete a real GitHub login before considering production authentication verified. A previously flagged domain still needs its security report investigated; a proxy is not evidence that the deployment is safe.
+
 ## Saving behavior
 
 Signed-in progress is stored in Postgres. Clearing cookies signs you out, but logging back in restores server-confirmed progress. Pending changes are cached per account in the browser and retried; clearing browser storage before they sync can still lose those unsaved changes.
