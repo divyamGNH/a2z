@@ -6,8 +6,8 @@ import { api, type useAccountProgress } from '../lib/account-progress';
 type Account = ReturnType<typeof useAccountProgress>;
 export default function AccountPanel({account,standalone=false}:{account:Account;standalone?:boolean}) {
  const router=useRouter();
- const [emailEnabled,setEmailEnabled]=useState(true);
- const [githubEnabled,setGithubEnabled]=useState(false),[checkingGithub,setCheckingGithub]=useState(false);
+ const [emailEnabled,setEmailEnabled]=useState(false);
+ const [githubEnabled,setGithubEnabled]=useState(false),[checkingGithub,setCheckingGithub]=useState(true);
  const [configError,setConfigError]=useState(false),[configRetry,setConfigRetry]=useState(0);
  const [mode,setMode]=useState<'login'|'signup'|'forgot'|'reset'|null>(standalone?'login':null),[busy,setBusy]=useState(false),[message,setMessage]=useState(''),[formError,setFormError]=useState(''),[token,setToken]=useState('');
  useEffect(()=>{const params=new URLSearchParams(window.location.search);if(params.get('token')){setToken(params.get('token')!);setMode('reset')}if(params.get('error')){setFormError(params.get('oauth')==='github' ? 'GitHub sign-in did not finish. Please start a new GitHub sign-in attempt.' : 'That verification or recovery link is invalid or expired. Please request a new one.');setMode('login')}},[]);

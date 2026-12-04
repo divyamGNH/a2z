@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node index.mjs",
     "dev": "node --watch index.mjs",
-    "test": "node --test api.test.mjs config.test.mjs"
+    "test": "node --test api.test.mjs config.test.mjs progress-cache.test.mjs"
   },
   "dependencies": {
     "better-auth": "^1.7.9",
@@ -16,7 +16,7 @@
     "express-rate-limit": "^8.7.1",
     "helmet": "^8.3.0",
     "kysely": "^0.29.6",
-    "nodemailer": "^10.1.1",
+    "nodemailer": "^10.1.4",
     "pg": "^8.23.1"
   },
   "engines": {

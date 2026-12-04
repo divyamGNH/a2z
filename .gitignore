@@ -6,5 +6,6 @@ out/
 .env.*
 !.env.example
 backend/storage/
+exports/
 *.log
 .DS_Store

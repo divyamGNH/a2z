@@ -12,7 +12,7 @@
     "typecheck": "npm run typecheck --workspace=a2z-frontend",
     "api": "npm start --workspace=a2z-backend",
     "api:dev": "npm run dev --workspace=a2z-backend",
-    "test": "node --test scripts/data.test.mjs",
+    "test": "node --test scripts/data.test.mjs scripts/client-cache.test.mjs",
     "test:api": "npm test --workspace=a2z-backend",
     "data:build": "node scripts/build-data.mjs",
     "check:client": "node scripts/check-client-secrets.mjs"

@@ -13,6 +13,7 @@ import { getMigrations } from 'better-auth/db/migration';
 import nodemailer from 'nodemailer';
 import { githubProviders } from './github.mjs';
 import { checkProductionConfig } from './config.mjs';
+import { createProgressCache } from './progress-cache.mjs';
 
 const ids = new Set(JSON.parse(readFileSync(new URL('./data/question-ids.json', import.meta.url), 'utf8')));
 export async function createServer(options = {}) {
@@ -60,14 +61,17 @@ export async function createServer(options = {}) {
   updated_at TEXT NOT NULL,
   PRIMARY KEY (user_id, question_id)
  );`);
- async function snapshot(userId) {
+ const progressCache=createProgressCache();
+ async function loadSnapshot(userId) {
   const { rows } = await db.query('SELECT question_id, solved, starred, note FROM question_progress WHERE user_id = $1', [userId]);
   return { solved: rows.filter(r => r.solved).map(r => r.question_id), starred: rows.filter(r => r.starred).map(r => r.question_id), notes: Object.fromEntries(rows.filter(r => r.note).map(r => [r.question_id, r.note])) };
  }
+ const snapshot=userId=>progressCache.get(userId,()=>loadSnapshot(userId));
  const app = express();
  app.disable('x-powered-by');
  if (production) app.set('trust proxy', 1);
  app.use(helmet());
+ app.use('/api',(req,res,next)=>{res.set('Cache-Control','private, no-store');next()});
  app.use(cors({ origin: frontend, credentials: true, methods: ['GET', 'POST', 'PATCH', 'OPTIONS'] }));
  app.use('/api', rateLimit({ windowMs: 60000, limit: 300, standardHeaders: 'draft-8', legacyHeaders: false }));
  app.use((req, res, next) => { if (['POST','PATCH','PUT','DELETE'].includes(req.method) && req.headers.origin !== frontend) return res.status(403).json({ message: 'Untrusted request origin.' }); next(); });
@@ -102,10 +106,11 @@ export async function createServer(options = {}) {
      [res.locals.userId, JSON.stringify(latest), new Date().toISOString()]);
    }
    await client.query('COMMIT');
+   progressCache.invalidate(res.locals.userId);
    res.json({ progress: await snapshot(res.locals.userId) });
   } catch { await client.query('ROLLBACK'); res.status(503).json({ message: 'Progress could not be saved. Please retry.' }); }
   finally { client.release(); }
  });
- app.use((error, req, res, next) => res.status(error.status === 413 ? 413 : error.type === 'entity.parse.failed' ? 400 : 503).json({ message: error.status === 413 ? 'This progress upload is too large.' : 'Invalid request.' }));
- return { app, auth, db, close: () => db.end() };
+ app.use((error, req, res, next) => res.status(error.status === 413 ? 413 : error.type === 'entity.parse.failed' ? 400 : 503).json({ message: error.status === 413 ? 'This progress upload is too large.' : error.type === 'entity.parse.failed' ? 'Invalid request.' : 'The account service is temporarily unavailable. Please retry.' }));
+ return { app, auth, db, close: () => {progressCache.clear();return db.end()} };
 }

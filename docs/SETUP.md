@@ -94,7 +94,9 @@ The Render service address remains `https://a2z-77cw.onrender.com`, as used in t
 
 Signed-in progress is stored in Postgres. Clearing cookies signs you out, but logging back in restores server-confirmed progress. Pending changes are cached per account in the browser and retried; clearing browser storage before they sync can still lose those unsaved changes.
 
-The UI refreshes other-device progress every 15 seconds and when focused. Per-field updates avoid overwriting unrelated edits; the last accepted write wins if two devices change the same field. Existing guest progress can be explicitly merged into an account. Guest access is an explicit choice lasting for that tab session.
+Progress reads are cached per verified account for 60 seconds in browser memory and tab session storage. Concurrent reads share a request; session identity is still checked on page entry and is never stored in this cache. Hidden tabs stop polling; visible tabs check every minute and on focus/return online, respecting the cache lifetime. The Node API caches per-user progress snapshots for 30 seconds with an 8 MB / 100-entry limit, while checking authorization on every request. Writes invalidate caches immediately. Other-device changes may take roughly 90 seconds to appear. Manual Retry bypasses the browser cache. API responses remain private/no-store so a CDN cannot share account data.
+
+Edits are persisted to the local pending queue immediately and batched after 600 ms of inactivity. Per-field updates avoid overwriting unrelated edits; the last accepted write wins if two devices change the same field. Existing guest progress can be explicitly merged into an account. Guest access is an explicit choice lasting for that tab session. Logout clears the browser read cache and notifies other tabs. Personal exports/import reports belong in ignored `exports/`, not in Git.
 
 ## Development checks
 

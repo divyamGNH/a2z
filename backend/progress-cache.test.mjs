@@ -1,0 +1,7 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { createProgressCache } from './progress-cache.mjs';
+test('User snapshots deduplicate and expire; accounts never share entries',async()=>{let time=0,calls=0;const c=createProgressCache({ttl:30,now:()=>time});const load=async()=>++calls;assert.deepEqual(await Promise.all([c.get('a',load),c.get('a',load)]),[1,1]);assert.equal(await c.get('b',load),2);assert.equal(await c.get('a',load),1);time=31;assert.equal(await c.get('a',load),3)});
+test('Committed-write invalidation cannot be undone by an earlier slow read',async()=>{const c=createProgressCache();let finish;const old=c.get('a',()=>new Promise(resolve=>{finish=resolve}));await Promise.resolve();c.invalidate('a');assert.equal(await c.get('a',async()=>'new'),'new');finish('old');await old;assert.equal(await c.get('a',async()=>'incorrect'),'new')});
+test('Cache memory and entry limits evict instead of retaining unbounded snapshots',async()=>{let calls=0;const c=createProgressCache({maxBytes:10,maxEntries:1});await c.get('a',async()=>++calls);await c.get('b',async()=>++calls);await c.get('a',async()=>++calls);assert.equal(calls,3);await c.get('huge',async()=>'x'.repeat(20));assert.equal(await c.get('huge',async()=>'small'),'small')});
+test('Failed database reads are retried',async()=>{const c=createProgressCache();await assert.rejects(c.get('a',async()=>{throw Error('db unavailable')}));assert.equal(await c.get('a',async()=>'ok'),'ok')});
