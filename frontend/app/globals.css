@@ -39,3 +39,72 @@
  .lecture-heading>.lecture-progress{width:48px;flex-basis:48px}
  .lecture-heading small{font-size:9px;min-width:32px}
 }
+
+/* Responsive sheet and account layouts; wide tables become problem cards on phones. */
+.progress-main,.login-intro,.login-form-column,.account-state,.account-state>div,.step-content,.lecture,.table-scroll{min-width:0}
+.step-title,.lecture-heading>span,.account-state,.migration-prompt,.sync-error,.auth-error,.auth-message{overflow-wrap:anywhere}
+.filters select{min-width:0}
+.modal{max-height:calc(100dvh - 40px);overflow-y:auto}
+.modal h3{overflow-wrap:anywhere}
+.modal>div>.icon-button{flex-shrink:0}
+@media(min-width:551px) and (max-width:900px){
+ .progress-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px}
+ .difficulty-stats{grid-column:1/-1;display:flex;gap:24px;border-left:0;border-top:1px solid var(--line);padding:18px 0 0;min-width:0;width:100%}
+ .difficulty-summary{flex:1;min-width:0}
+ .hero-meta{flex-wrap:wrap}
+ .classic-controls{flex-wrap:wrap}
+ .step-heading{grid-template-columns:18px minmax(0,1fr) 80px 54px;gap:12px}
+ .step-heading>.step-progress{width:80px}
+ .account-panel{flex-wrap:wrap}
+ .account-actions{flex-wrap:wrap;min-width:0}
+ .account-email{overflow-wrap:anywhere}
+}
+@media(max-width:650px){
+ .table-scroll{overflow:visible;border:0}
+ .table-scroll table{display:block;min-width:0;width:100%}
+ .table-scroll thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .table-scroll tbody{display:grid;gap:10px}
+ .table-scroll tr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center;border:1px solid var(--line);border-radius:8px;padding:10px 6px;background:var(--panel)}
+ .table-scroll tr.solved{background:var(--soft)}
+ .table-scroll td{height:auto;min-width:0;padding:0;border:0}
+ .table-scroll td:first-child{grid-column:1;grid-row:1;display:grid;place-items:center;min-height:44px}
+ .table-scroll td:first-child input{width:24px;height:24px;margin:0}
+ .table-scroll .problem-name{grid-column:2/-1;grid-row:1;padding:4px 6px;font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+ .table-scroll td:last-child{grid-column:2/-1;grid-row:2;text-align:left;padding:0 6px 8px}
+ .table-scroll td:nth-child(n+3):nth-child(-n+8){grid-row:3;display:flex;flex-direction:column;align-items:center;align-self:start;padding-top:8px;border-top:1px solid var(--line)}
+ .table-scroll td:nth-child(n+3):nth-child(-n+8)::before{font-size:9px;color:var(--muted);line-height:16px}
+ .table-scroll td:nth-child(3)::before{content:'Article'}
+ .table-scroll td:nth-child(4)::before{content:'Video'}
+ .table-scroll td:nth-child(5)::before{content:'LeetCode'}
+ .table-scroll td:nth-child(6)::before{content:'GFG'}
+ .table-scroll td:nth-child(7)::before{content:'Notes'}
+ .table-scroll td:nth-child(8)::before{content:'Revise'}
+ .table-scroll .resource,.table-scroll .row-button{min-width:44px;min-height:44px;justify-content:center;align-items:center}
+ .sync-error{flex-wrap:wrap;gap:8px}
+ .sync-error>span{flex:1 1 180px;min-width:0}
+ .list-caption{flex-wrap:wrap;gap:10px}
+ .list-caption>button,.backup>button,.tabs>button{min-height:44px}
+ .icon-button,.shuffle-button{min-width:44px;min-height:44px;flex-shrink:0}
+ .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .search{grid-column:1/-1;min-height:44px}
+ .filters select{width:100%;max-width:100%;height:44px;padding:0 6px;font-size:11px}
+ .search input,.auth-modal input,.modal textarea{font-size:16px}
+ .login-intro h1{max-width:none;font-size:clamp(28px,7.5vw,36px)}
+ .standalone-auth .auth-card{padding:22px 18px}
+ .modal-backdrop{padding:12px}
+ .modal{max-height:calc(100dvh - 24px);padding:20px}
+}
+@media(max-width:360px){
+ .table-scroll td:nth-child(n+3):nth-child(-n+8){grid-row:auto;grid-column:span 2}
+ main,.nav-wrap{padding-left:12px;padding-right:12px}
+ .progress-card{padding:16px;gap:12px}
+ .progress-main{min-width:0;flex-basis:calc(100% - 64px)}
+ .progress-title{flex-wrap:wrap;gap:6px}
+ .difficulty-stats{gap:10px}
+ .step-heading{grid-template-columns:14px minmax(0,1fr) 32px 40px;gap:6px;padding:14px 9px}
+ .step-heading>.step-progress{width:32px}
+ .step-heading>.step-counter{min-width:40px}
+ .lecture-heading>.lecture-progress{width:30px;flex-basis:30px}
+ .tabs{gap:12px}
+ .backup{gap:2px}
+}
