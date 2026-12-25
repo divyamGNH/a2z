@@ -41,6 +41,9 @@
 }
 
 /* Responsive sheet and account layouts; wide tables become problem cards on phones. */
+.header-actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-shrink:0}
+.repository-link{flex-shrink:0}
+@media(max-width:550px){.nav-wrap{gap:10px}}
 .progress-main,.login-intro,.login-form-column,.account-state,.account-state>div,.step-content,.lecture,.table-scroll{min-width:0}
 .step-title,.lecture-heading>span,.account-state,.migration-prompt,.sync-error,.auth-error,.auth-message{overflow-wrap:anywhere}
 .filters select{min-width:0}
